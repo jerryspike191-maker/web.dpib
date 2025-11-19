@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alumni DPIB | SMKN 6 Malang</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      body {
+        background-color: #0d0d0d;
+        color: #f1f1f1;
+        font-family: "Poppins", sans-serif;
+        overflow-x: hidden;
+      }
+      .navbar {
+        background: linear-gradient(90deg, #b30000, #4b0000);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+      }
+      .navbar-brand,
+      .nav-link {
+        color: #fff !important;
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+      .navbar-brand:hover,
+      .nav-link:hover {
+        color: #ffd700 !important;
+      }
+      .navbar-brand img {
+        width: 40px;
+        margin-right: 10px;
+      }
+
+      .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=1600&q=80") center/cover;
+        height: 80vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: relative;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #fff;
+        text-shadow: 0 0 10px rgba(255, 0, 0, 0.6);
+      }
+      .hero p {
+        font-size: 1.2rem;
+        color: #ccc;
+        max-width: 600px;
+      }
+
+      .btn-custom {
+        background: #b30000;
+        color: white;
+        font-weight: 600;
+        border: none;
+        transition: 0.3s ease;
+      }
+      .btn-custom:hover {
+        background: #ff0000;
+        box-shadow: 0 0 10px rgba(255, 0, 0, 0.6);
+      }
+
+      .section {
+        padding: 70px 0;
+      }
+      .section h2 {
+        color: #ff3333;
+        margin-bottom: 30px;
+        font-weight: 700;
+        text-shadow: 0 0 5px rgba(255, 0, 0, 0.3);
+      }
+
+      .alumni-card {
+        background: #1a1a1a;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s, background 0.3s;
+      }
+      .alumni-card:hover {
+        transform: translateY(-10px);
+        background: #2a2a2a;
+        box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+      }
+      .alumni-card img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+      }
+      .alumni-card h5 {
+        color: #ff3333;
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+      .alumni-card p {
+        color: #ccc;
+        font-size: 0.95rem;
+      }
+
+      footer {
+        background: linear-gradient(90deg, #4b0000, #b30000);
+        color: white;
+        text-align: center;
+        padding: 25px 0;
+        position: relative;
+        overflow: hidden;
+      }
+      footer::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -50%;
+        width: 200%;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #ff0000, transparent);
+        animation: moveLine 3s linear infinite;
+      }
+      @keyframes moveLine {
+        0% {
+          left: -50%;
+        }
+        100% {
+          left: 100%;
+        }
+      }
+      footer img {
+        width: 40px;
+        margin-bottom: 10px;
+      }
+      footer p {
+        margin: 0;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="logosmk.png" alt="Logo SMKN 6 Malang" />
+          DPIB SMKN 6 Malang
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="profil.html">Profil</a></li>
+            <li class="nav-item"><a class="nav-link" href="program.html">Program</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+            <li class="nav-item"><a class="nav-link" href="guru.html">Guru</a></li>
+            <li class="nav-item"><a class="nav-link active" href="#">Alumni</a></li>
+            <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero" data-aos="fade-up">
+      <h1>Alumni Jurusan DPIB</h1>
+      <p>Kami bangga dengan prestasi alumni kami yang telah sukses di berbagai bidang arsitektur, konstruksi, dan desain bangunan.</p>
+      <a href="#alumni" class="btn btn-custom mt-3">Lihat Alumni</a>
+    </section>
+
+    <section class="section text-center" data-aos="fade-down" style="background: linear-gradient(90deg, #b30000, #4b0000)">
+      <div class="container">
+        <h2>Tentang Alumni</h2>
+        <p>Alumni DPIB SMKN 6 Malang telah menorehkan prestasi di dunia pendidikan dan industri konstruksi. Kami menjaga jejaring untuk terus mendukung pertumbuhan karier dan kolaborasi antar alumni.</p>
+      </div>
+    </section>
+
+    <section class="section text-center" id="alumni" data-aos="fade-up">
+      <div class="container">
+        <h2>Alumni Berprestasi</h2>
+        <div class="row justify-content-center g-4">
+          <div class="col-md-4">
+            <div class="alumni-card">
+              <img src="WhatsApp Image 2025-11-18 at 12.41.34_aa77af86.jpg" alt="Alumni 1" />
+              <h5>Ahmad Fauzi</h5>
+              <p>Arsitek Muda di PT. Bangun Kreatif</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="alumni-card">
+              <img src="WhatsApp Image 2025-11-18 at 12.41.34_aa77af86.jpg" alt="Alumni 2" />
+              <h5>Siti Rahma</h5>
+              <p>Desainer Interior di Studio Kreatif</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="alumni-card">
+              <img src="WhatsApp Image 2025-11-18 at 12.41.34_aa77af86.jpg" alt="Alumni 3" />
+              <h5>Budi Santoso</h5>
+              <p>Project Manager di PT. Konstruksi Jaya</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section text-center" data-aos="fade-up" style="background: #1a1a1a">
+      <div class="container">
+        <h2>Testimonial Alumni</h2>
+        <div class="row justify-content-center g-4">
+          <div class="col-md-6">
+            <div class="alumni-card">
+              <p>"Jurusan DPIB memberikan bekal yang sangat berguna dalam karier saya. Lingkungan belajar yang mendukung membuat saya siap menghadapi dunia kerja."</p>
+              <h5>- Ahmad Fauzi</h5>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="alumni-card">
+              <p>"Koneksi dengan alumni lain dan pengalaman praktik langsung sangat membantu saya berkembang sebagai profesional di bidang desain."</p>
+              <h5>- Siti Rahma</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <img src="logosmk.png" alt="Logo SMKN 6 Malang" />
+      <p>© 2025 Jurusan DPIB - SMKN 6 Malang<br />Dirancang oleh siswa DPIB dengan semangat membangun masa depan.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true });
+    </script>
+  </body>
+</html>
